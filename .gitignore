@@ -2,7 +2,7 @@
 cypress/dowloads
 cypress/screenshots
 cypress/videos/.*mp4
-*.log
+# *.log
 *.xml
 *.html
 .vscode
